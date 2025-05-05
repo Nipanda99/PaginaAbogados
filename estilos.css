@@ -270,3 +270,116 @@ text-align: center;
   font-size: 23px;
   color: #fff;
 }
+
+#whatsapp a{
+  background: none;
+  position: fixed;
+  top:85%;
+  right:15px;
+  width: :200px;
+}
+
+#whatsapp img{
+  width: :100px;
+  height: 100px;
+}
+
+.menu-icon{
+  display:none;
+}
+
+@media (max-width: 800px){
+nav{
+  position: absolute;
+  top: 70px;
+  left:0px;
+  background: #5cb9ff;
+  width:100%;
+  display: none;
+}
+
+nav .lista{
+  flex-direction: column;
+}
+.menu-icon{
+  width:42px;
+  display:block;
+}
+
+.Titular{
+  margin-top:53px;
+}
+
+h1 {
+  font-size: :49px;
+}
+
+h2{
+  font-size: 19px;
+}
+
+.contenedor-sobremi{
+  flex-direction: column;;
+}
+
+.psobremi{
+    width:90%;
+    margin-left: 20px;
+}
+
+.contenedor-servicios{
+  flex-direction: column;
+}
+
+.servicio.violeta{
+  width:72%;
+  margin-left:auto;
+  margin-right: auto;
+  margin-top:20px
+}
+
+.servicio.celeste{
+  width:72%;
+  margin-left:auto;
+  margin-right: auto;
+  margin-top:20px;
+
+}
+h3{
+  font-size: 46px;
+}
+
+.contenedor-porque{
+  flex-direction: column;
+}
+
+.porque-singular{
+  width:95%;
+}
+
+.contenedor-publicaciones{
+  flex-direction: column;
+}
+
+.publicacion{
+  width: 85%;
+  margin: auto;
+}
+
+#whatsapp a{
+  right: -24px;
+  top: 88%;
+}
+
+#whatsapp img{
+  width: 101%;
+  height:50px;
+}
+}
+
+@media (min-width:700px) and (max-width:900px){
+  header{
+    height: 53vh;
+  }
+
+}

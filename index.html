@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="owlcarousel/owl.carousel.min.css">
 <link rel="stylesheet" href="owlcarousel/owl.theme.default.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js"> </script>
+<meta name="viewport" content="width=device-width, user-scalable=no">
 </head>
 
 <body>
@@ -19,6 +20,7 @@
 <div class="Contenedor">
     <div class="Menu">
       <p class="titu"> Asesoría Legal Casos Familiares</p>
+      <img class="menu-icon" src="menu.png">
       <nav>
         <ul class="lista">
           <li>Sobre mi</li>
@@ -183,6 +185,12 @@
   </div>
 </section>
 
+<section id="whatsapp">
+<a href="https://wa.me/56978917330">
+  <img src="WhatsApp_icon.PNG" alt="">
+</a>
+</section>
+
 <script src="owlcarousel/jquery.min.js"></script>
 <script src="owlcarousel/owl.carousel.min.js"></script>
 
@@ -203,6 +211,11 @@ $('.owl-carousel').owlCarousel({
             items:4
         }
     }
+})
+
+$('.menu-icon').click(function(){
+
+  $('header nav').slideToggle();
 })
 
 </script>
